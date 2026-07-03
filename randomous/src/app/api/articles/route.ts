@@ -1,6 +1,7 @@
 import { NextResponse } from 'next/server';
 import clientPromise from '@/lib/mongodb';
 
+export const runtime = 'edge';
 // Function to turn a Title into a URL-friendly Slug
 // Example: "How to Make Money" -> "how-to-make-money"
 function slugify(text: string) {

@@ -3,6 +3,7 @@ import Navbar from '@/components/shared/Navbar';
 import { format } from 'date-fns';
 import { notFound } from 'next/navigation';
 
+export const runtime = 'edge';
 async function getArticle(slug: string) {
   const client = await clientPromise;
   const db = client.db("randomous");
